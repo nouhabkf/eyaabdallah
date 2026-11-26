@@ -1,8 +1,9 @@
 # Source de vérité du protocole.
 # Toute modification d'une règle scientifique se fait ici, avant de lire le test.
 # Préparation, entraînement, seuil et évaluation du vendredi validés.
-# SHAP d'illustration et audit descriptif des variables sont ouverts.
-# Aucune variable n'est retirée. La stabilité n'est pas lancée.
+# SHAP, audit, ablation séparée, permutation du vendredi et stabilité sont enregistrés.
+# La stabilité couvre les graines, les sous-échantillons du train et le découpage par journée.
+# Le modèle officiel conserve les 61 variables.
 # Le test ne sert pas à modifier le modèle, le seuil ou les caractéristiques.
 
 project:

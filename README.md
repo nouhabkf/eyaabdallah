@@ -83,14 +83,14 @@ $env:PYTHONIOENCODING = "utf-8"
 C:\venvs\explainable-ids\Scripts\python.exe -m jupyter notebook notebooks/expliquer_un_detecteur_intrusion.ipynb
 ```
 
-L'exécution affiche les résultats enregistrés. Elle ne réentraîne pas les modèles et ne recalcule pas SHAP. Pour relancer la chaîne depuis les CSV, les scripts `scripts/00_verify_setup.py` à `scripts/08_test_permutation.py` suivent l'ordre du protocole. Les phases déjà exécutées ne doivent pas être relancées si l'on veut conserver les fichiers officiels.
+L'exécution affiche les résultats enregistrés. Elle ne réentraîne pas les modèles et ne recalcule pas SHAP. Pour relancer la chaîne depuis les CSV, les scripts suivent l'ordre du protocole, de `scripts/00_verify_setup.py` à `scripts/08_test_permutation.py`, puis `scripts/09_stability_split.py` pour le découpage par journée du train. Les phases déjà exécutées ne doivent pas être relancées si l'on veut conserver les fichiers officiels.
 
 ## Organisation
 
 ```text
 config/          protocole et graines
 src/explainable_ids/  code du pipeline
-scripts/         points d'entrée, de la vérification à la permutation
+scripts/         points d'entrée, de la vérification au découpage par journée
 tests/           contrôles du protocole
 notebooks/       rapport final exécutable
 outputs/metrics  JSON et scores enregistrés
