@@ -92,7 +92,6 @@ config/          protocole et graines
 src/explainable_ids/  code du pipeline
 scripts/         points d'entrée, de la vérification à la permutation
 tests/           contrôles du protocole
-docs/            rapports de chaque étape
 notebooks/       rapport final exécutable
 outputs/metrics  JSON et scores enregistrés
 outputs/tables   tableaux CSV
