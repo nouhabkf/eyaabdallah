@@ -1,0 +1,1071 @@
+{
+  "official_model_modified": false,
+  "friday_read": false,
+  "friday_rows_used": 0,
+  "threshold_modified": false,
+  "hyperparameters_modified": false,
+  "hyperparameters": {
+    "subsample": 1.0,
+    "n_estimators": 100,
+    "min_child_weight": 1,
+    "max_depth": 8,
+    "learning_rate": 0.2,
+    "colsample_bytree": 1.0
+  },
+  "role": "second découpage chronologique du train officiel, par journée",
+  "shap_sample": {
+    "rows": 2000,
+    "seed": 42,
+    "source": "stability_shap_sample_indices.npy",
+    "validation_rows_excluded_with_friday_group": 25243,
+    "max_absolute_row": 1899764
+  },
+  "runs": [
+    {
+      "run_id": "officiel-lundi-mercredi",
+      "experiment": "chronological_day_split",
+      "train_days": [
+        "Monday",
+        "Tuesday",
+        "Wednesday"
+      ],
+      "held_out_days": [],
+      "train_rows": 1527133,
+      "train_attacks": 202780,
+      "families": {
+        "DoS GoldenEye": 10286,
+        "DoS Hulk": 172719,
+        "DoS Slowhttptest": 5228,
+        "DoS slowloris": 5384,
+        "FTP-Patator": 5933,
+        "Heartbleed": 11,
+        "SSH-Patator": 3219
+      },
+      "ranking": [
+        {
+          "rank": 1,
+          "feature": "Destination Port",
+          "mean_abs_shap": 3.817221164703369
+        },
+        {
+          "rank": 2,
+          "feature": "Bwd Packet Length Std",
+          "mean_abs_shap": 1.9369266033172607
+        },
+        {
+          "rank": 3,
+          "feature": "Init_Win_bytes_backward",
+          "mean_abs_shap": 1.794023036956787
+        },
+        {
+          "rank": 4,
+          "feature": "Bwd Packet Length Mean",
+          "mean_abs_shap": 1.7858622074127197
+        },
+        {
+          "rank": 5,
+          "feature": "Init_Win_bytes_forward",
+          "mean_abs_shap": 1.0170257091522217
+        },
+        {
+          "rank": 6,
+          "feature": "Fwd IAT Min",
+          "mean_abs_shap": 0.6838063597679138
+        },
+        {
+          "rank": 7,
+          "feature": "Bwd Packet Length Min",
+          "mean_abs_shap": 0.6704683303833008
+        },
+        {
+          "rank": 8,
+          "feature": "Bwd Packets/s",
+          "mean_abs_shap": 0.6585263013839722
+        },
+        {
+          "rank": 9,
+          "feature": "Bwd Packet Length Max",
+          "mean_abs_shap": 0.5090456604957581
+        },
+        {
+          "rank": 10,
+          "feature": "min_seg_size_forward",
+          "mean_abs_shap": 0.358775794506073
+        },
+        {
+          "rank": 11,
+          "feature": "Fwd Header Length",
+          "mean_abs_shap": 0.33310654759407043
+        },
+        {
+          "rank": 12,
+          "feature": "Total Backward Packets",
+          "mean_abs_shap": 0.26110023260116577
+        },
+        {
+          "rank": 13,
+          "feature": "Flow IAT Std",
+          "mean_abs_shap": 0.2356056421995163
+        },
+        {
+          "rank": 14,
+          "feature": "Bwd Header Length",
+          "mean_abs_shap": 0.23318490386009216
+        },
+        {
+          "rank": 15,
+          "feature": "Flow IAT Mean",
+          "mean_abs_shap": 0.22390207648277283
+        },
+        {
+          "rank": 16,
+          "feature": "Fwd IAT Max",
+          "mean_abs_shap": 0.20853333175182343
+        },
+        {
+          "rank": 17,
+          "feature": "Active Min",
+          "mean_abs_shap": 0.18828846514225006
+        },
+        {
+          "rank": 18,
+          "feature": "URG Flag Count",
+          "mean_abs_shap": 0.18492215871810913
+        },
+        {
+          "rank": 19,
+          "feature": "PSH Flag Count",
+          "mean_abs_shap": 0.1828489899635315
+        },
+        {
+          "rank": 20,
+          "feature": "Fwd IAT Total",
+          "mean_abs_shap": 0.16089783608913422
+        },
+        {
+          "rank": 21,
+          "feature": "Flow IAT Min",
+          "mean_abs_shap": 0.15238414704799652
+        },
+        {
+          "rank": 22,
+          "feature": "Flow Bytes/s",
+          "mean_abs_shap": 0.1343831568956375
+        },
+        {
+          "rank": 23,
+          "feature": "Total Length of Bwd Packets",
+          "mean_abs_shap": 0.13014677166938782
+        },
+        {
+          "rank": 24,
+          "feature": "Flow Duration",
+          "mean_abs_shap": 0.12339571118354797
+        },
+        {
+          "rank": 25,
+          "feature": "Fwd Packets/s",
+          "mean_abs_shap": 0.12291420996189117
+        },
+        {
+          "rank": 26,
+          "feature": "Packet Length Std",
+          "mean_abs_shap": 0.12256991118192673
+        },
+        {
+          "rank": 27,
+          "feature": "Idle Min",
+          "mean_abs_shap": 0.12058240920305252
+        },
+        {
+          "rank": 28,
+          "feature": "Flow Packets/s",
+          "mean_abs_shap": 0.1132747009396553
+        },
+        {
+          "rank": 29,
+          "feature": "Total Fwd Packets",
+          "mean_abs_shap": 0.11246564239263535
+        },
+        {
+          "rank": 30,
+          "feature": "Fwd Packet Length Max",
+          "mean_abs_shap": 0.11094864457845688
+        },
+        {
+          "rank": 31,
+          "feature": "Max Packet Length",
+          "mean_abs_shap": 0.10366334766149521
+        },
+        {
+          "rank": 32,
+          "feature": "Fwd IAT Mean",
+          "mean_abs_shap": 0.09721795469522476
+        },
+        {
+          "rank": 33,
+          "feature": "FIN Flag Count",
+          "mean_abs_shap": 0.09313936531543732
+        },
+        {
+          "rank": 34,
+          "feature": "Flow IAT Max",
+          "mean_abs_shap": 0.0887388065457344
+        },
+        {
+          "rank": 35,
+          "feature": "Packet Length Mean",
+          "mean_abs_shap": 0.07870311290025711
+        },
+        {
+          "rank": 36,
+          "feature": "Bwd IAT Min",
+          "mean_abs_shap": 0.07268302887678146
+        },
+        {
+          "rank": 37,
+          "feature": "Idle Max",
+          "mean_abs_shap": 0.06955966353416443
+        },
+        {
+          "rank": 38,
+          "feature": "Fwd Packet Length Mean",
+          "mean_abs_shap": 0.06762096285820007
+        },
+        {
+          "rank": 39,
+          "feature": "Min Packet Length",
+          "mean_abs_shap": 0.06567863374948502
+        },
+        {
+          "rank": 40,
+          "feature": "Fwd PSH Flags",
+          "mean_abs_shap": 0.06375851482152939
+        },
+        {
+          "rank": 41,
+          "feature": "Fwd IAT Std",
+          "mean_abs_shap": 0.05993867665529251
+        },
+        {
+          "rank": 42,
+          "feature": "Average Packet Size",
+          "mean_abs_shap": 0.049366433173418045
+        },
+        {
+          "rank": 43,
+          "feature": "Fwd Packet Length Std",
+          "mean_abs_shap": 0.048687342554330826
+        },
+        {
+          "rank": 44,
+          "feature": "act_data_pkt_fwd",
+          "mean_abs_shap": 0.03934529051184654
+        },
+        {
+          "rank": 45,
+          "feature": "Total Length of Fwd Packets",
+          "mean_abs_shap": 0.03636188060045242
+        },
+        {
+          "rank": 46,
+          "feature": "Fwd Packet Length Min",
+          "mean_abs_shap": 0.029392698779702187
+        },
+        {
+          "rank": 47,
+          "feature": "Bwd IAT Max",
+          "mean_abs_shap": 0.025546124204993248
+        },
+        {
+          "rank": 48,
+          "feature": "Bwd IAT Mean",
+          "mean_abs_shap": 0.02119603008031845
+        },
+        {
+          "rank": 49,
+          "feature": "Idle Mean",
+          "mean_abs_shap": 0.02053612284362316
+        },
+        {
+          "rank": 50,
+          "feature": "Bwd IAT Total",
+          "mean_abs_shap": 0.013645471073687077
+        },
+        {
+          "rank": 51,
+          "feature": "Down/Up Ratio",
+          "mean_abs_shap": 0.011919083073735237
+        },
+        {
+          "rank": 52,
+          "feature": "Bwd IAT Std",
+          "mean_abs_shap": 0.011547889560461044
+        },
+        {
+          "rank": 53,
+          "feature": "Active Max",
+          "mean_abs_shap": 0.008556533604860306
+        },
+        {
+          "rank": 54,
+          "feature": "Idle Std",
+          "mean_abs_shap": 0.006001845467835665
+        },
+        {
+          "rank": 55,
+          "feature": "ACK Flag Count",
+          "mean_abs_shap": 0.0025414302945137024
+        },
+        {
+          "rank": 56,
+          "feature": "Packet Length Variance",
+          "mean_abs_shap": 0.0024014676455408335
+        },
+        {
+          "rank": 57,
+          "feature": "Active Mean",
+          "mean_abs_shap": 0.0017816416220739484
+        },
+        {
+          "rank": 58,
+          "feature": "Active Std",
+          "mean_abs_shap": 0.0014692578697577119
+        },
+        {
+          "rank": 59,
+          "feature": "RST Flag Count",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 60,
+          "feature": "ECE Flag Count",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 61,
+          "feature": "Subflow Bwd Bytes",
+          "mean_abs_shap": 0.0
+        }
+      ],
+      "model_seed": 42,
+      "refit": false
+    },
+    {
+      "train_seconds": 14.981308099988382,
+      "scale_pos_weight": 100.0423951048951,
+      "train_rows": 924740,
+      "train_attacks": 9152,
+      "margin_error": 8.58306884765625e-06,
+      "ranking": [
+        {
+          "rank": 1,
+          "feature": "Destination Port",
+          "mean_abs_shap": 10.684798240661621
+        },
+        {
+          "rank": 2,
+          "feature": "min_seg_size_forward",
+          "mean_abs_shap": 1.6649978160858154
+        },
+        {
+          "rank": 3,
+          "feature": "Init_Win_bytes_backward",
+          "mean_abs_shap": 0.5196862816810608
+        },
+        {
+          "rank": 4,
+          "feature": "Bwd IAT Total",
+          "mean_abs_shap": 0.328113853931427
+        },
+        {
+          "rank": 5,
+          "feature": "Fwd IAT Min",
+          "mean_abs_shap": 0.3097917139530182
+        },
+        {
+          "rank": 6,
+          "feature": "Packet Length Std",
+          "mean_abs_shap": 0.3093884587287903
+        },
+        {
+          "rank": 7,
+          "feature": "Flow IAT Min",
+          "mean_abs_shap": 0.29255789518356323
+        },
+        {
+          "rank": 8,
+          "feature": "Init_Win_bytes_forward",
+          "mean_abs_shap": 0.24126490950584412
+        },
+        {
+          "rank": 9,
+          "feature": "Packet Length Mean",
+          "mean_abs_shap": 0.18409626185894012
+        },
+        {
+          "rank": 10,
+          "feature": "Fwd IAT Std",
+          "mean_abs_shap": 0.1516137570142746
+        },
+        {
+          "rank": 11,
+          "feature": "Bwd Packet Length Min",
+          "mean_abs_shap": 0.14610441029071808
+        },
+        {
+          "rank": 12,
+          "feature": "Fwd Packets/s",
+          "mean_abs_shap": 0.14392174780368805
+        },
+        {
+          "rank": 13,
+          "feature": "Total Fwd Packets",
+          "mean_abs_shap": 0.1310839056968689
+        },
+        {
+          "rank": 14,
+          "feature": "Total Length of Fwd Packets",
+          "mean_abs_shap": 0.12214372307062149
+        },
+        {
+          "rank": 15,
+          "feature": "Fwd Header Length",
+          "mean_abs_shap": 0.1176021620631218
+        },
+        {
+          "rank": 16,
+          "feature": "Bwd Packets/s",
+          "mean_abs_shap": 0.11373429745435715
+        },
+        {
+          "rank": 17,
+          "feature": "Max Packet Length",
+          "mean_abs_shap": 0.10239869356155396
+        },
+        {
+          "rank": 18,
+          "feature": "Min Packet Length",
+          "mean_abs_shap": 0.10223350673913956
+        },
+        {
+          "rank": 19,
+          "feature": "Fwd IAT Mean",
+          "mean_abs_shap": 0.08374109119176865
+        },
+        {
+          "rank": 20,
+          "feature": "Flow Bytes/s",
+          "mean_abs_shap": 0.07171544432640076
+        },
+        {
+          "rank": 21,
+          "feature": "Fwd IAT Total",
+          "mean_abs_shap": 0.06953036040067673
+        },
+        {
+          "rank": 22,
+          "feature": "Flow IAT Std",
+          "mean_abs_shap": 0.06143492832779884
+        },
+        {
+          "rank": 23,
+          "feature": "Fwd PSH Flags",
+          "mean_abs_shap": 0.05253027379512787
+        },
+        {
+          "rank": 24,
+          "feature": "Fwd Packet Length Mean",
+          "mean_abs_shap": 0.04620242863893509
+        },
+        {
+          "rank": 25,
+          "feature": "Bwd IAT Mean",
+          "mean_abs_shap": 0.044656384736299515
+        },
+        {
+          "rank": 26,
+          "feature": "Flow Duration",
+          "mean_abs_shap": 0.04040595516562462
+        },
+        {
+          "rank": 27,
+          "feature": "Total Length of Bwd Packets",
+          "mean_abs_shap": 0.040069013833999634
+        },
+        {
+          "rank": 28,
+          "feature": "Bwd IAT Min",
+          "mean_abs_shap": 0.0340161956846714
+        },
+        {
+          "rank": 29,
+          "feature": "Flow IAT Mean",
+          "mean_abs_shap": 0.03217637538909912
+        },
+        {
+          "rank": 30,
+          "feature": "Down/Up Ratio",
+          "mean_abs_shap": 0.021243302151560783
+        },
+        {
+          "rank": 31,
+          "feature": "Flow Packets/s",
+          "mean_abs_shap": 0.014065203256905079
+        },
+        {
+          "rank": 32,
+          "feature": "Flow IAT Max",
+          "mean_abs_shap": 0.013348497450351715
+        },
+        {
+          "rank": 33,
+          "feature": "Bwd Packet Length Mean",
+          "mean_abs_shap": 0.012704863213002682
+        },
+        {
+          "rank": 34,
+          "feature": "Bwd Packet Length Std",
+          "mean_abs_shap": 0.0108853904530406
+        },
+        {
+          "rank": 35,
+          "feature": "Total Backward Packets",
+          "mean_abs_shap": 0.00920442957431078
+        },
+        {
+          "rank": 36,
+          "feature": "Bwd IAT Std",
+          "mean_abs_shap": 0.007734705228358507
+        },
+        {
+          "rank": 37,
+          "feature": "Fwd IAT Max",
+          "mean_abs_shap": 0.00728658027946949
+        },
+        {
+          "rank": 38,
+          "feature": "act_data_pkt_fwd",
+          "mean_abs_shap": 0.005498799961060286
+        },
+        {
+          "rank": 39,
+          "feature": "Bwd Header Length",
+          "mean_abs_shap": 0.003834704402834177
+        },
+        {
+          "rank": 40,
+          "feature": "PSH Flag Count",
+          "mean_abs_shap": 0.001970781711861491
+        },
+        {
+          "rank": 41,
+          "feature": "Fwd Packet Length Std",
+          "mean_abs_shap": 0.0013703316217288375
+        },
+        {
+          "rank": 42,
+          "feature": "Fwd Packet Length Max",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 43,
+          "feature": "Fwd Packet Length Min",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 44,
+          "feature": "Bwd Packet Length Max",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 45,
+          "feature": "Bwd IAT Max",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 46,
+          "feature": "Packet Length Variance",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 47,
+          "feature": "FIN Flag Count",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 48,
+          "feature": "RST Flag Count",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 49,
+          "feature": "ACK Flag Count",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 50,
+          "feature": "URG Flag Count",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 51,
+          "feature": "ECE Flag Count",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 52,
+          "feature": "Average Packet Size",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 53,
+          "feature": "Subflow Bwd Bytes",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 54,
+          "feature": "Active Mean",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 55,
+          "feature": "Active Std",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 56,
+          "feature": "Active Max",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 57,
+          "feature": "Active Min",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 58,
+          "feature": "Idle Mean",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 59,
+          "feature": "Idle Std",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 60,
+          "feature": "Idle Max",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 61,
+          "feature": "Idle Min",
+          "mean_abs_shap": 0.0
+        }
+      ],
+      "run_id": "lundi-mardi",
+      "experiment": "chronological_day_split",
+      "train_days": [
+        "Monday",
+        "Tuesday"
+      ],
+      "held_out_days": [
+        "Wednesday"
+      ],
+      "families": {
+        "FTP-Patator": 5933,
+        "SSH-Patator": 3219
+      },
+      "model_seed": 42,
+      "refit": true,
+      "model_path": "C:\\Users\\nouha\\OneDrive\\Desktop\\projet eya\\outputs\\models\\stability\\xgboost_split_lundi-mardi.joblib"
+    },
+    {
+      "train_seconds": 17.125297099992167,
+      "scale_pos_weight": 4.050562185619883,
+      "train_rows": 1024153,
+      "train_attacks": 202780,
+      "margin_error": 9.5367431640625e-06,
+      "ranking": [
+        {
+          "rank": 1,
+          "feature": "Destination Port",
+          "mean_abs_shap": 4.028456687927246
+        },
+        {
+          "rank": 2,
+          "feature": "Bwd Packet Length Std",
+          "mean_abs_shap": 2.5188825130462646
+        },
+        {
+          "rank": 3,
+          "feature": "Init_Win_bytes_backward",
+          "mean_abs_shap": 2.21272349357605
+        },
+        {
+          "rank": 4,
+          "feature": "Bwd Packet Length Mean",
+          "mean_abs_shap": 1.4489811658859253
+        },
+        {
+          "rank": 5,
+          "feature": "Init_Win_bytes_forward",
+          "mean_abs_shap": 0.9938337206840515
+        },
+        {
+          "rank": 6,
+          "feature": "Bwd Packet Length Min",
+          "mean_abs_shap": 0.7322519421577454
+        },
+        {
+          "rank": 7,
+          "feature": "min_seg_size_forward",
+          "mean_abs_shap": 0.6203340291976929
+        },
+        {
+          "rank": 8,
+          "feature": "Bwd Packets/s",
+          "mean_abs_shap": 0.5088047385215759
+        },
+        {
+          "rank": 9,
+          "feature": "Bwd Packet Length Max",
+          "mean_abs_shap": 0.46998584270477295
+        },
+        {
+          "rank": 10,
+          "feature": "Fwd Header Length",
+          "mean_abs_shap": 0.42617765069007874
+        },
+        {
+          "rank": 11,
+          "feature": "Fwd IAT Mean",
+          "mean_abs_shap": 0.4027077257633209
+        },
+        {
+          "rank": 12,
+          "feature": "Bwd Header Length",
+          "mean_abs_shap": 0.37451350688934326
+        },
+        {
+          "rank": 13,
+          "feature": "Fwd IAT Min",
+          "mean_abs_shap": 0.3131147623062134
+        },
+        {
+          "rank": 14,
+          "feature": "Packet Length Std",
+          "mean_abs_shap": 0.1946791261434555
+        },
+        {
+          "rank": 15,
+          "feature": "URG Flag Count",
+          "mean_abs_shap": 0.18904754519462585
+        },
+        {
+          "rank": 16,
+          "feature": "Total Backward Packets",
+          "mean_abs_shap": 0.18289881944656372
+        },
+        {
+          "rank": 17,
+          "feature": "Flow Bytes/s",
+          "mean_abs_shap": 0.17253655195236206
+        },
+        {
+          "rank": 18,
+          "feature": "Flow IAT Min",
+          "mean_abs_shap": 0.1612931787967682
+        },
+        {
+          "rank": 19,
+          "feature": "Flow IAT Mean",
+          "mean_abs_shap": 0.1450200378894806
+        },
+        {
+          "rank": 20,
+          "feature": "Idle Min",
+          "mean_abs_shap": 0.12486855685710907
+        },
+        {
+          "rank": 21,
+          "feature": "Flow IAT Max",
+          "mean_abs_shap": 0.12139841169118881
+        },
+        {
+          "rank": 22,
+          "feature": "Fwd IAT Total",
+          "mean_abs_shap": 0.1201312467455864
+        },
+        {
+          "rank": 23,
+          "feature": "Fwd Packet Length Max",
+          "mean_abs_shap": 0.11906562000513077
+        },
+        {
+          "rank": 24,
+          "feature": "Flow Packets/s",
+          "mean_abs_shap": 0.10384880006313324
+        },
+        {
+          "rank": 25,
+          "feature": "Fwd IAT Std",
+          "mean_abs_shap": 0.0981912761926651
+        },
+        {
+          "rank": 26,
+          "feature": "Fwd Packets/s",
+          "mean_abs_shap": 0.09344825893640518
+        },
+        {
+          "rank": 27,
+          "feature": "Fwd IAT Max",
+          "mean_abs_shap": 0.0932517945766449
+        },
+        {
+          "rank": 28,
+          "feature": "FIN Flag Count",
+          "mean_abs_shap": 0.09298823773860931
+        },
+        {
+          "rank": 29,
+          "feature": "Flow Duration",
+          "mean_abs_shap": 0.09092465043067932
+        },
+        {
+          "rank": 30,
+          "feature": "act_data_pkt_fwd",
+          "mean_abs_shap": 0.08036227524280548
+        },
+        {
+          "rank": 31,
+          "feature": "Fwd PSH Flags",
+          "mean_abs_shap": 0.07951217889785767
+        },
+        {
+          "rank": 32,
+          "feature": "Flow IAT Std",
+          "mean_abs_shap": 0.07839583605527878
+        },
+        {
+          "rank": 33,
+          "feature": "Total Length of Bwd Packets",
+          "mean_abs_shap": 0.06297716498374939
+        },
+        {
+          "rank": 34,
+          "feature": "Fwd Packet Length Std",
+          "mean_abs_shap": 0.06268970668315887
+        },
+        {
+          "rank": 35,
+          "feature": "Active Min",
+          "mean_abs_shap": 0.05881154164671898
+        },
+        {
+          "rank": 36,
+          "feature": "Fwd Packet Length Mean",
+          "mean_abs_shap": 0.05833455175161362
+        },
+        {
+          "rank": 37,
+          "feature": "Total Fwd Packets",
+          "mean_abs_shap": 0.05559451878070831
+        },
+        {
+          "rank": 38,
+          "feature": "Total Length of Fwd Packets",
+          "mean_abs_shap": 0.043596282601356506
+        },
+        {
+          "rank": 39,
+          "feature": "Packet Length Mean",
+          "mean_abs_shap": 0.0394727885723114
+        },
+        {
+          "rank": 40,
+          "feature": "Bwd IAT Min",
+          "mean_abs_shap": 0.03676167502999306
+        },
+        {
+          "rank": 41,
+          "feature": "Bwd IAT Max",
+          "mean_abs_shap": 0.031380459666252136
+        },
+        {
+          "rank": 42,
+          "feature": "Min Packet Length",
+          "mean_abs_shap": 0.028169097378849983
+        },
+        {
+          "rank": 43,
+          "feature": "Average Packet Size",
+          "mean_abs_shap": 0.027551153674721718
+        },
+        {
+          "rank": 44,
+          "feature": "Max Packet Length",
+          "mean_abs_shap": 0.0268848929554224
+        },
+        {
+          "rank": 45,
+          "feature": "Idle Mean",
+          "mean_abs_shap": 0.026799233630299568
+        },
+        {
+          "rank": 46,
+          "feature": "Idle Max",
+          "mean_abs_shap": 0.025904661044478416
+        },
+        {
+          "rank": 47,
+          "feature": "Fwd Packet Length Min",
+          "mean_abs_shap": 0.01932128705084324
+        },
+        {
+          "rank": 48,
+          "feature": "PSH Flag Count",
+          "mean_abs_shap": 0.01748952828347683
+        },
+        {
+          "rank": 49,
+          "feature": "Bwd IAT Std",
+          "mean_abs_shap": 0.017423788085579872
+        },
+        {
+          "rank": 50,
+          "feature": "Bwd IAT Total",
+          "mean_abs_shap": 0.012956162914633751
+        },
+        {
+          "rank": 51,
+          "feature": "Active Max",
+          "mean_abs_shap": 0.011328356340527534
+        },
+        {
+          "rank": 52,
+          "feature": "ACK Flag Count",
+          "mean_abs_shap": 0.01102814357727766
+        },
+        {
+          "rank": 53,
+          "feature": "Bwd IAT Mean",
+          "mean_abs_shap": 0.010254804976284504
+        },
+        {
+          "rank": 54,
+          "feature": "Active Mean",
+          "mean_abs_shap": 0.008877960033714771
+        },
+        {
+          "rank": 55,
+          "feature": "Packet Length Variance",
+          "mean_abs_shap": 0.004193132743239403
+        },
+        {
+          "rank": 56,
+          "feature": "Down/Up Ratio",
+          "mean_abs_shap": 0.0008062568376772106
+        },
+        {
+          "rank": 57,
+          "feature": "Active Std",
+          "mean_abs_shap": 0.00011795102182077244
+        },
+        {
+          "rank": 58,
+          "feature": "RST Flag Count",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 59,
+          "feature": "ECE Flag Count",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 60,
+          "feature": "Subflow Bwd Bytes",
+          "mean_abs_shap": 0.0
+        },
+        {
+          "rank": 61,
+          "feature": "Idle Std",
+          "mean_abs_shap": 0.0
+        }
+      ],
+      "run_id": "mardi-mercredi",
+      "experiment": "chronological_day_split",
+      "train_days": [
+        "Tuesday",
+        "Wednesday"
+      ],
+      "held_out_days": [
+        "Monday"
+      ],
+      "families": {
+        "DoS GoldenEye": 10286,
+        "DoS Hulk": 172719,
+        "DoS Slowhttptest": 5228,
+        "DoS slowloris": 5384,
+        "FTP-Patator": 5933,
+        "Heartbleed": 11,
+        "SSH-Patator": 3219
+      },
+      "model_seed": 42,
+      "refit": true,
+      "model_path": "C:\\Users\\nouha\\OneDrive\\Desktop\\projet eya\\outputs\\models\\stability\\xgboost_split_mardi-mercredi.joblib"
+    }
+  ],
+  "pairs": [
+    {
+      "left": "officiel-lundi-mercredi",
+      "right": "lundi-mardi",
+      "jaccard_top10": 0.3333333333333333,
+      "spearman_full_ranking": 0.49063987308302487
+    },
+    {
+      "left": "officiel-lundi-mercredi",
+      "right": "mardi-mercredi",
+      "jaccard_top10": 0.8181818181818182,
+      "spearman_full_ranking": 0.893707033315706
+    },
+    {
+      "left": "lundi-mardi",
+      "right": "mardi-mercredi",
+      "jaccard_top10": 0.25,
+      "spearman_full_ranking": 0.5202538339502909
+    }
+  ],
+  "moves_against_official": {
+    "lundi-mardi": [
+      "Bwd Packet Length Std passe du rang 2 au rang 34",
+      "Bwd Packet Length Mean passe du rang 4 au rang 33",
+      "Init_Win_bytes_forward passe du rang 5 au rang 8",
+      "Fwd IAT Min passe du rang 6 au rang 5",
+      "Bwd Packet Length Min passe du rang 7 au rang 11",
+      "Bwd Packets/s passe du rang 8 au rang 16",
+      "Bwd Packet Length Max passe du rang 9 au rang 44",
+      "min_seg_size_forward passe du rang 10 au rang 2",
+      "Bwd IAT Total passe du rang 50 au rang 4",
+      "Packet Length Std passe du rang 26 au rang 6",
+      "Flow IAT Min passe du rang 21 au rang 7",
+      "Packet Length Mean passe du rang 35 au rang 9",
+      "Fwd IAT Std passe du rang 41 au rang 10"
+    ],
+    "mardi-mercredi": [
+      "Fwd IAT Min passe du rang 6 au rang 13",
+      "Bwd Packet Length Min passe du rang 7 au rang 6",
+      "min_seg_size_forward passe du rang 10 au rang 7",
+      "Fwd Header Length passe du rang 11 au rang 10"
+    ]
+  },
+  "limits": [
+    "Le mercredi porte l'essentiel des attaques du train, surtout DoS Hulk. Le retirer change la composition des attaques apprises, pas seulement la taille de l'échantillon.",
+    "Le lundi est surtout du trafic normal. Le retirer change le poids du trafic bénin face aux attaques du mardi et du mercredi.",
+    "L'échantillon d'explication reste le jeudi, qui contient peu d'attaques et aucune famille du vendredi.",
+    "Les hyperparamètres restent ceux choisis sur le train complet. Ils ne sont pas recherchés de nouveau sur chaque coupe.",
+    "Cette comparaison n'utilise pas le vendredi et ne remplace pas l'évaluation officielle."
+  ],
+  "reading": "Le classement officiel, appris du lundi au mercredi, sert de référence. Le lundi compte 502 980 flux, tous bénins. Le mardi ajoute FTP-Patator (5 933) et SSH-Patator (3 219). Le mercredi porte les 193 628 autres attaques du train, dont 172 719 DoS Hulk. Retirer le mercredi ne laisse que 9 152 attaques. `scale_pos_weight`, recalculé sur cette coupe, passe de 6,531 à 100,042. Le Jaccard du top 10 avec le classement officiel tombe à 0,333 et le Spearman des 61 rangs à 0,491. `Bwd Packet Length Std` passe du rang 2 au rang 34, `Bwd Packet Length Mean` du rang 4 au rang 33, et `Bwd Packet Length Max` du rang 9 au rang 44. `min_seg_size_forward` monte du rang 10 au rang 2. Entrent dans le top 10 : `Bwd IAT Total`, `Packet Length Std`, `Flow IAT Min`, `Packet Length Mean` et `Fwd IAT Std`. Retirer le lundi ne retire aucune attaque. `scale_pos_weight` passe à 4,051. Le Jaccard reste à 0,818 et le Spearman à 0,894. `Fwd IAT Min` sort du top 10, au rang 13, et `Fwd Header Length` y entre, au rang 10. Les deux coupes entre elles ont un Jaccard de 0,250 et un Spearman de 0,520. Le classement SHAP dépend donc des journées présentes dans l'apprentissage, parce que ces journées ne portent pas les mêmes familles. Cette comparaison ne choisit ni le modèle, ni le seuil, ni les variables. Elle ne lit pas le vendredi."
+}

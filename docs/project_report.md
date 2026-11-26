@@ -60,6 +60,10 @@ L'expérience B ne crée pas un nouveau découpage chronologique. Pour les grain
 
 Le cœur du classement tient. Destination Port est toujours premier, Bwd Packet Length Std toujours deuxième. Les deux fenêtres initiales et Bwd Packet Length Mean restent dans les cinq premiers. Le Jaccard moyen du top 10 est 0,818 et le Spearman moyen des 61 rangs est 0,904. Ce qui bouge est la frontière du top 10 : Fwd IAT Min passe du rang 6, sur le train complet, aux rangs 9, 9 et 12 ; Fwd Header Length entre au rang 10 dans deux sous-échantillons ; Bwd Packet Length Min sort une fois, au rang 11.
 
+Une troisième expérience repartitionne le train officiel par journée. Elle est distincte des sous-échantillons. Chaque ligne du lundi, du mardi et du mercredi appartient à une seule journée. Deux apprentissages sont ajustés, avec les hyperparamètres officiels et la graine 42 : lundi et mardi, le mercredi tenu hors de l'ajustement ; mardi et mercredi, le lundi tenu hors de l'ajustement. Le jeudi et le vendredi n'entrent dans aucun de ces ajustements. Les explications portent sur le même échantillon de 2 000 flux du jeudi. Les fichiers sont `docs/stability_split.md`, `outputs/metrics/stability_split.json`, `outputs/tables/stability_split_top10.csv`, `outputs/tables/stability_split_agreement.csv` et `outputs/figures/stability_split_ranks.png`.
+
+Le lundi compte 502 980 flux, tous bénins. Le mardi et le lundi ensemble comptent 924 740 lignes et 9 152 attaques, uniquement FTP-Patator et SSH-Patator. Le mercredi porte les 193 628 autres attaques du train, dont 172 719 DoS Hulk. Retirer le mercredi fait passer `scale_pos_weight` de 6,531 à 100,042. Le Jaccard du top 10 avec le classement officiel tombe à 0,333 et le Spearman des 61 rangs à 0,491. Les longueurs de paquets retour sortent du sommet. Retirer le lundi ne retire aucune attaque. `scale_pos_weight` passe à 4,051. Le Jaccard reste à 0,818 et le Spearman à 0,894. Les deux coupes entre elles ont un Jaccard de 0,250. Le classement SHAP dépend donc des journées d'apprentissage, parce que ces journées ne portent pas les mêmes familles d'attaques. Cette comparaison ne choisit ni le modèle, ni le seuil, ni les variables.
+
 ## Nettoyage et littérature
 
 La référence exigée est Engelen, Rimmer et Joosen, 2021 [1]. Le texte lu est leur article et la documentation étendue qu'ils publient à part [2]. Ils repartent des PCAP, corrigent CICFlowMeter, reconstruisent les flux et réétiquettent une partie du jeu. Plus de 20 % des traces d'origine sont reconstruites ou réétiquetées. Nous n'avons pas refait ce travail. Les CSV publics restent la source, lus sans être modifiés. Le journal de nos opérations est `docs/cleaning_log.md`.
@@ -82,7 +86,7 @@ Les autres défauts qu'ils établissent restent donc ouverts dans notre fichier 
 
 ## Hors périmètre
 
-Les partitions 70/15/15 d'origine, pour les graines 1001, 1002 et 1003, n'ont pas été créées. Elles auraient mélangé le vendredi dans l'apprentissage. L'expérience B validée les remplace. Le modèle d'ablation n'est pas comparé sur le vendredi. Les trois variables suspectes ne sont pas retirées une par une. Aucune de ces suites n'est lancée.
+Les partitions 70/15/15 d'origine, pour les graines 1001, 1002 et 1003, n'ont pas été créées. Elles auraient mélangé le vendredi dans l'apprentissage. L'expérience B reste l'étude des sous-échantillons du train. Le découpage par journée décrit plus haut reste à l'intérieur du lundi, du mardi et du mercredi. Le modèle d'ablation n'est pas comparé sur le vendredi. Les trois variables suspectes ne sont pas retirées une par une. Aucune de ces suites n'est lancée.
 
 ## Bibliographie
 

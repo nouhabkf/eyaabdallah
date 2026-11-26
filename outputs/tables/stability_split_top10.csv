@@ -1,0 +1,31 @@
+run_id,experiment,rank,feature,mean_abs_shap
+officiel-lundi-mercredi,chronological_day_split,1,Destination Port,3.817221164703369
+officiel-lundi-mercredi,chronological_day_split,2,Bwd Packet Length Std,1.9369266033172607
+officiel-lundi-mercredi,chronological_day_split,3,Init_Win_bytes_backward,1.794023036956787
+officiel-lundi-mercredi,chronological_day_split,4,Bwd Packet Length Mean,1.7858622074127197
+officiel-lundi-mercredi,chronological_day_split,5,Init_Win_bytes_forward,1.0170257091522217
+officiel-lundi-mercredi,chronological_day_split,6,Fwd IAT Min,0.6838063597679138
+officiel-lundi-mercredi,chronological_day_split,7,Bwd Packet Length Min,0.6704683303833008
+officiel-lundi-mercredi,chronological_day_split,8,Bwd Packets/s,0.6585263013839722
+officiel-lundi-mercredi,chronological_day_split,9,Bwd Packet Length Max,0.5090456604957581
+officiel-lundi-mercredi,chronological_day_split,10,min_seg_size_forward,0.358775794506073
+lundi-mardi,chronological_day_split,1,Destination Port,10.684798240661621
+lundi-mardi,chronological_day_split,2,min_seg_size_forward,1.6649978160858154
+lundi-mardi,chronological_day_split,3,Init_Win_bytes_backward,0.5196862816810608
+lundi-mardi,chronological_day_split,4,Bwd IAT Total,0.328113853931427
+lundi-mardi,chronological_day_split,5,Fwd IAT Min,0.3097917139530182
+lundi-mardi,chronological_day_split,6,Packet Length Std,0.3093884587287903
+lundi-mardi,chronological_day_split,7,Flow IAT Min,0.29255789518356323
+lundi-mardi,chronological_day_split,8,Init_Win_bytes_forward,0.24126490950584412
+lundi-mardi,chronological_day_split,9,Packet Length Mean,0.18409626185894012
+lundi-mardi,chronological_day_split,10,Fwd IAT Std,0.1516137570142746
+mardi-mercredi,chronological_day_split,1,Destination Port,4.028456687927246
+mardi-mercredi,chronological_day_split,2,Bwd Packet Length Std,2.5188825130462646
+mardi-mercredi,chronological_day_split,3,Init_Win_bytes_backward,2.21272349357605
+mardi-mercredi,chronological_day_split,4,Bwd Packet Length Mean,1.4489811658859253
+mardi-mercredi,chronological_day_split,5,Init_Win_bytes_forward,0.9938337206840515
+mardi-mercredi,chronological_day_split,6,Bwd Packet Length Min,0.7322519421577454
+mardi-mercredi,chronological_day_split,7,min_seg_size_forward,0.6203340291976929
+mardi-mercredi,chronological_day_split,8,Bwd Packets/s,0.5088047385215759
+mardi-mercredi,chronological_day_split,9,Bwd Packet Length Max,0.46998584270477295
+mardi-mercredi,chronological_day_split,10,Fwd Header Length,0.42617765069007874

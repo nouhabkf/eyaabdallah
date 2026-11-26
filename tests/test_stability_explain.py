@@ -25,6 +25,14 @@ def test_spearman_detects_a_reversal() -> None:
     assert spearman_ranks(forward, backward) == -1.0
 
 
+def test_split_source_does_not_replace_the_official_model() -> None:
+    source = (ROOT / "src" / "explainable_ids" / "stability_split.py").read_text(encoding="utf-8")
+    script = (ROOT / "scripts" / "09_stability_split.py").read_text(encoding="utf-8")
+    assert "xgboost.joblib" not in script
+    assert "test.npy" not in source
+    assert "xgboost_split_" in source
+
+
 def test_stability_source_does_not_replace_the_official_model() -> None:
     source = (ROOT / "src" / "explainable_ids" / "stability_explain.py").read_text(encoding="utf-8")
     script = (ROOT / "scripts" / "07_stability_explanations.py").read_text(encoding="utf-8")

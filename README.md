@@ -12,7 +12,7 @@ Sur le vendredi, la PR-AUC vaut 0,806. Au seuil 0,01, la précision vaut 0,997 e
 
 Retirer ensemble le port de destination et les deux fenêtres initiales fait passer la PR-AUC du jeudi de 0,932 à 0,618. Cette ablation ne remplace pas le modèle officiel. Le vendredi n'a pas été rescoré pour elle.
 
-Les graines 42, 7 et 123 donnent le même classement SHAP, parce que `subsample` et `colsample_bytree` valent 1. Changer 30 % des flux du train officiel déplace la frontière du top 10. Le Jaccard moyen y vaut 0,818.
+Les graines 42, 7 et 123 donnent le même classement SHAP, parce que `subsample` et `colsample_bytree` valent 1. Changer 30 % des flux du train officiel déplace la frontière du top 10. Le Jaccard moyen y vaut 0,818. Un second découpage, par journée et toujours à l'intérieur du train officiel, déplace davantage le classement : retirer le mercredi donne un Jaccard de 0,333, retirer le lundi un Jaccard de 0,818.
 
 ## Données
 
@@ -55,7 +55,7 @@ C:\venvs\explainable-ids\Scripts\python.exe -m pip install -r requirements.txt
 
 Bibliothèques principales : numpy 2.5.4, pandas 3.1.1, scikit-learn 1.9.1, xgboost 3.4.1, shap 0.54.1, matplotlib 3.11.2, pyarrow 26.0.1, joblib 1.6.0, jupyter 1.1.1.
 
-Graines. `PYTHONHASHSEED` vaut 42. La recherche, les modèles officiels, l'échantillon SHAP et la permutation utilisent la graine 42. L'étude de stabilité ajoute les graines de modèle 7 et 123, puis les graines 1001, 1002 et 1003 pour les sous-échantillons du train.
+Graines. `PYTHONHASHSEED` vaut 42. La recherche, les modèles officiels, l'échantillon SHAP et la permutation utilisent la graine 42. L'étude de stabilité ajoute les graines de modèle 7 et 123, puis les graines 1001, 1002 et 1003 pour les sous-échantillons du train. Le découpage par journée garde la graine de modèle 42.
 
 ## Données CIC-IDS2017
 

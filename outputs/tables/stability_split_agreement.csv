@@ -1,0 +1,4 @@
+left,right,jaccard_top10,spearman_full_ranking
+officiel-lundi-mercredi,lundi-mardi,0.3333333333333333,0.49063987308302487
+officiel-lundi-mercredi,mardi-mercredi,0.8181818181818182,0.893707033315706
+lundi-mardi,mardi-mercredi,0.25,0.5202538339502909
